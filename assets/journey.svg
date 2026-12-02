@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Career: dibapc.com 2017 to 2020, Alpha Credit 2020 to 2022, LexaGPT 2023 to 2025, Kaçırma 2025 to now">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0E16"/>
+      <stop offset="1" stop-color="#0F1522"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2A3550"/>
+      <stop offset=".55" stop-color="#7C6CFF"/>
+      <stop offset="1" stop-color="#22D3A6"/>
+    </linearGradient>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
+      .sans{font-family:"Segoe UI",Inter,-apple-system,Helvetica,Arial,sans-serif}
+      .yr{font-size:13px;fill:#5D6B82;letter-spacing:1.5px}
+      .co{font-size:20px;font-weight:700;fill:#EEF3FA}
+      .ro{font-size:14px;fill:#22D3A6}
+      .tx{font-size:14px;fill:#8FA0BA}
+      .draw{stroke-dasharray:1060;stroke-dashoffset:1060;animation:draw 2.2s ease-out .2s forwards}
+      .now{transform-origin:980px 70px;animation:ping 2s ease-out infinite}
+      @keyframes draw{to{stroke-dashoffset:0}}
+      @keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+    </style>
+  </defs>
+  <rect x=".75" y=".75" width="1198.5" height="298.5" rx="18" fill="url(#bg)" stroke="#1E2738" stroke-width="1.5"/>
+
+  <path d="M70 70H1130" stroke="#1A2233" stroke-width="3" stroke-linecap="round"/>
+  <path d="M70 70H1130" stroke="url(#line)" stroke-width="3" stroke-linecap="round" class="draw"/>
+
+  <g fill="#0D1320" stroke-width="2.5">
+    <circle cx="80" cy="70" r="8" stroke="#3A4766"/>
+    <circle cx="380" cy="70" r="8" stroke="#5A5FB0"/>
+    <circle cx="680" cy="70" r="8" stroke="#7C6CFF"/>
+  </g>
+  <circle cx="980" cy="70" r="8" fill="#22D3A6" class="now"/>
+  <circle cx="980" cy="70" r="8" fill="#22D3A6"/>
+
+  <g class="mono yr">
+    <text x="70" y="40">2017 – 2020</text>
+    <text x="370" y="40">2020 – 2022</text>
+    <text x="670" y="40">2023 – 2025</text>
+    <text x="970" y="40" fill="#7FE3C6">2025 – NOW</text>
+  </g>
+
+  <g class="sans">
+    <text x="70" y="124" class="co">dibapc.com</text>
+    <text x="70" y="148" class="ro mono">Full-Stack PHP Developer</text>
+    <text x="70" y="182" class="tx">Admin panels and landing</text>
+    <text x="70" y="202" class="tx">pages in object-oriented,</text>
+    <text x="70" y="222" class="tx">unit-tested PHP.</text>
+
+    <text x="370" y="124" class="co">Alpha Credit</text>
+    <text x="370" y="148" class="ro mono">Full-Stack PHP Developer</text>
+    <text x="370" y="182" class="tx">Payment, card-order and KYC</text>
+    <text x="370" y="202" class="tx">workflows with admin</text>
+    <text x="370" y="222" class="tx">dashboards on Laravel.</text>
+
+    <text x="670" y="124" class="co">LexaGPT</text>
+    <text x="670" y="148" class="ro mono">Senior Full-Stack Developer</text>
+    <text x="670" y="182" class="tx">AI language-learning SaaS:</text>
+    <text x="670" y="202" class="tx">LLM workflows, AI speaking</text>
+    <text x="670" y="222" class="tx">coach, Nuxt 3 front end.</text>
+
+    <text x="970" y="124" class="co">Kaçırma</text>
+    <text x="970" y="148" class="ro mono">AI Engineer · kacirma.app</text>
+    <text x="970" y="182" class="tx">B2B SaaS AI assistant for</text>
+    <text x="970" y="202" class="tx">small businesses. Sole</text>
+    <text x="970" y="222" class="tx">developer, live customers.</text>
+  </g>
+  <text x="1130" y="272" text-anchor="end" class="mono" font-size="12" fill="#3F4B62">backend → full-stack → AI systems</text>
+</svg>

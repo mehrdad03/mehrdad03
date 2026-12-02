@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="49 versioned agent tools, 5 business modules, 3 messaging channels, backend since 2017">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A0E16"/>
+      <stop offset="1" stop-color="#0F1522"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3A6"/>
+      <stop offset="1" stop-color="#7C6CFF"/>
+    </linearGradient>
+    <style>
+      .n{font-family:"Segoe UI",Inter,-apple-system,Helvetica,Arial,sans-serif;font-size:46px;font-weight:700;fill:#F4F7FB}
+      .l{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;font-size:13px;fill:#8393AC;letter-spacing:1.5px}
+      .bar{animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both}
+      @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    </style>
+  </defs>
+  <rect x=".75" y=".75" width="1198.5" height="148.5" rx="18" fill="url(#bg)" stroke="#1E2738" stroke-width="1.5"/>
+  <g stroke="#1E2738" stroke-width="1.5"><path d="M300 28V122M600 28V122M900 28V122"/></g>
+
+  <g text-anchor="middle">
+    <text x="150" y="80" class="n">49</text>
+    <text x="150" y="108" class="l">VERSIONED AGENT TOOLS</text>
+    <text x="450" y="80" class="n">5</text>
+    <text x="450" y="108" class="l">BUSINESS MODULES</text>
+    <text x="750" y="80" class="n">3</text>
+    <text x="750" y="108" class="l">MESSAGING CHANNELS</text>
+    <text x="1050" y="80" class="n">2017</text>
+    <text x="1050" y="108" class="l">SHIPPING BACKEND SINCE</text>
+  </g>
+  <g fill="url(#acc)">
+    <rect x="110" y="124" width="80" height="3" rx="1.5" class="bar" style="transform-origin:150px 0"/>
+    <rect x="410" y="124" width="80" height="3" rx="1.5" class="bar" style="transform-origin:450px 0;animation-delay:.15s"/>
+    <rect x="710" y="124" width="80" height="3" rx="1.5" class="bar" style="transform-origin:750px 0;animation-delay:.3s"/>
+    <rect x="1010" y="124" width="80" height="3" rx="1.5" class="bar" style="transform-origin:1050px 0;animation-delay:.45s"/>
+  </g>
+</svg>
